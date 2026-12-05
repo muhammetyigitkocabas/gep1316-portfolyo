@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220">
+  <circle cx="110" cy="110" r="110" fill="#1f3a5f"/>
+  <text x="110" y="112" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="58" font-weight="700" fill="#ffffff" letter-spacing="4">MYK</text>
+  <polyline points="56,166 84,148 108,156 134,128 164,112" fill="none" stroke="#5fd3c4" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="164" cy="112" r="7" fill="#5fd3c4"/>
+</svg>

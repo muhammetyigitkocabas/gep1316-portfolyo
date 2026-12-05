@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Muhammet Yiğit Kocabaş - Ekonomi öğrencisi, kişisel tanıtım sayfası">
+  <title>Muhammet Yiğit Kocabaş | Dijital Kartvizit</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="atla" href="#icerik">İçeriğe atla</a>
+
+  <header class="ust-bant">
+    <div class="kapsayici ust-bant__ic">
+      <p class="logo">MYK</p>
+      <nav aria-label="Ana menü">
+        <ul class="menu">
+          <li><a href="#hakkimda">Hakkımda</a></li>
+          <li><a href="#ilgi">İlgi Alanlarım</a></li>
+          <li><a href="#calismalar">Çalışmalarım</a></li>
+          <li><a href="#iletisim">İletişim</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <section class="giris" id="hakkimda" aria-labelledby="baslik">
+      <div class="kapsayici giris__ic">
+        <img class="giris__gorsel" src="images/profil.svg" width="220" height="220"
+             alt="Lacivert daire içinde MYK baş harfleri ve altında yükselen bir çizgi grafik simgesi">
+        <div class="giris__metin">
+          <h1 id="baslik">Muhammet Yiğit Kocabaş</h1>
+          <p class="unvan">Ekonomi Öğrencisi · Veriyle düşünmeyi öğreniyorum</p>
+          <p>
+            Merhaba! Bahçeşehir Üniversitesi'nde ekonomi okuyorum. Mikroiktisat,
+            para politikası ve iktisadi düşünce tarihi derslerimde öğrendiklerimi
+            veriyle ve kodla birleştirmeye çalışıyorum. GEP1316 Kodlama Okuryazarlığı
+            dersinde Python ve web teknolojilerinin temellerini öğreniyorum.
+          </p>
+          <a class="dugme" href="#calismalar">Çalışmalarımı gör</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="bolum" id="ilgi" aria-labelledby="ilgi-baslik">
+      <div class="kapsayici">
+        <h2 id="ilgi-baslik">İlgi Alanlarım</h2>
+        <ul class="ilgi-listesi">
+          <li><strong>Para politikası:</strong> Merkez bankası kararlarının faiz ve enflasyona etkisi</li>
+          <li><strong>Mikroiktisat:</strong> Tüketici ve firma davranışları, piyasa dengesi</li>
+          <li><strong>İktisadi düşünce tarihi:</strong> Smith, Ricardo ve Marx'ın fikirleri</li>
+          <li><strong>Veri ve kodlama:</strong> Ekonomik verileri Python ile incelemek</li>
+          <li><strong>Verimli çalışma:</strong> Pomodoro tekniği ve ders planlama</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="bolum bolum--acik" id="calismalar" aria-labelledby="calisma-baslik">
+      <div class="kapsayici">
+        <h2 id="calisma-baslik">Bu Dersteki Çalışmalarım</h2>
+        <p class="bolum__aciklama">GEP1316 dersi boyunca hazırladığım projeler:</p>
+        <div class="kartlar">
+          <article class="kart">
+            <p class="kart__etiket" lang="en">Python</p>
+            <h3>Pomodoro Takip Uygulaması</h3>
+            <p>Ders çalışma planı oluşturan ve pomodoro oturumlarını kaydeden bir Python uygulaması (Ara Değerlendirme Ödevi 1).</p>
+          </article>
+          <article class="kart">
+            <p class="kart__etiket" lang="en">GitHub</p>
+            <h3>Haftalık Ödev Portfolyosu</h3>
+            <p>Dönem boyunca yaptığım haftalık ödevleri tek bir depoda topladığım çalışma arşivi.</p>
+          </article>
+          <article class="kart">
+            <p class="kart__etiket" lang="en">HTML &amp; CSS</p>
+            <h3>Dijital Kartvizit</h3>
+            <p>Şu anda incelediğiniz bu sayfa. Ara Değerlendirme Ödevi 2'deki web portfolyomun temeli olacak.</p>
+          </article>
+        </div>
+
+        <h3 class="tablo-baslik">Aldığım Dersler</h3>
+        <div class="tablo-kutu">
+          <table>
+            <caption>2026-2027 Güz dönemi derslerim ve başlıca konuları</caption>
+            <thead>
+              <tr>
+                <th scope="col">Ders</th>
+                <th scope="col">Konu</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>GEP1316</td><td>Kodlama Okuryazarlığı (Python, HTML/CSS)</td></tr>
+              <tr><td>ECO2211</td><td>Mikroiktisat</td></tr>
+              <tr><td>ECO3731</td><td>Para Teorisi ve Politikası</td></tr>
+              <tr><td>ECON 4191</td><td>Ekonomik Analiz I</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="bolum" id="iletisim" aria-labelledby="iletisim-baslik">
+      <div class="kapsayici">
+        <h2 id="iletisim-baslik">İletişim</h2>
+        <p>Bir proje fikriniz ya da sorunuz varsa formu doldurabilirsiniz.</p>
+        <form class="form" action="#" method="post">
+          <div class="form__alan">
+            <label for="ad">Adınız</label>
+            <input type="text" id="ad" name="ad" autocomplete="name" required>
+          </div>
+          <div class="form__alan">
+            <label for="eposta">E-posta adresiniz</label>
+            <input type="email" id="eposta" name="eposta" autocomplete="email" required>
+          </div>
+          <div class="form__alan">
+            <label for="mesaj">Mesajınız</label>
+            <textarea id="mesaj" name="mesaj" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="dugme">Gönder</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="alt-bant">
+    <div class="kapsayici">
+      <p>
+        GitHub: <a href="https://github.com/muhammetyigitkocabas">github.com/muhammetyigitkocabas</a>
+      </p>
+      <p>© 2026 Muhammet Yiğit Kocabaş · GEP1316 Ödev 5</p>
+    </div>
+  </footer>
+</body>
+</html>
